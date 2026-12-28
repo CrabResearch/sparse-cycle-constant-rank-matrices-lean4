@@ -1,0 +1,7 @@
+import Proofs.SparseCycleMatrices.SM_ASM_PaperJAssembly
+
+#print axioms Proofs.SparseCycleMatrices.SM_ASM.paperJ_foundations_and_main
+#print axioms Proofs.SparseCycleMatrices.SM_ASM.paperJ_finite_and_prym
+#print axioms Proofs.SparseCycleMatrices.SM_ASM.paperJ_arith_and_ranktest
+#print axioms Proofs.SparseCycleMatrices.SM_ASM.paperJ_elliptic_scale
+#print axioms Proofs.SparseCycleMatrices.SM_ASM.paperJ_main
